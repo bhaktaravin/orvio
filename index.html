@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pulsepaw</title>
-<meta name="description" content="Pulsepaw is a prototype dog activity collar and vet dashboard that flags when a dog's activity drops below its own normal between visits.">
+<title>Orvio</title>
+<meta name="description" content="Orvio is a prototype dog activity collar and vet dashboard that flags when a dog's activity drops below its own normal between visits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -148,9 +148,9 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
 <div class="wrap">
 
   <header class="bar">
-    <a class="mark" href="#top" aria-label="Pulsepaw home">
+    <a class="mark" href="#top" aria-label="Orvio home">
       <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--teal)"/><path d="M5 17h6l2.5-6 4 11 2.5-5h7" fill="none" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Pulsepaw
+      Orvio
     </a>
     <span class="mono">Prototype · Fremont, CA</span>
     <a class="btn small ghost" href="#talk">Talk to me</a>
@@ -160,7 +160,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
     <section class="hero">
       <div>
         <h1>See when a dog <em>slows down</em> between visits.</h1>
-        <p class="lede">Pulsepaw is a small activity collar and a dashboard for vets. It learns each dog's own normal and flags the ones whose walking, playing and resting change, using limits you set.</p>
+        <p class="lede">Orvio is a small activity collar and a dashboard for vets. It learns each dog's own normal and flags the ones whose walking, playing and resting change, using limits you set.</p>
         <div class="actions">
           <a class="btn" href="#talk">Give me 15 minutes of feedback</a>
           <a class="btn ghost" href="#built">See what works today</a>
@@ -185,7 +185,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
         <h2>Most of a dog's recovery happens at home, out of sight.</h2>
         <p>After a surgery or a new arthritis plan, the clinic usually learns how a dog is doing from a recheck or a phone call, and from what the owner remembers.</p>
         <p class="quote">“She's been a bit slow this week, I think?”</p>
-        <p>Owners notice change late, and they describe it in different ways. Pulsepaw gives the vet a measured trend for each dog, compared with that same dog's normal rather than an average for the breed.</p>
+        <p>Owners notice change late, and they describe it in different ways. Orvio gives the vet a measured trend for each dog, compared with that same dog's normal rather than an average for the breed.</p>
       </div>
     </section>
 
@@ -196,7 +196,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
         <ol class="steps">
           <li>
             <h3>The collar counts</h3>
-            <p>A motion sensor is read 50 times a second. Every second the collar decides whether the dog is resting, walking or playing, and counts steps.</p>
+            <p>The collar measures movement through the day, sorts it into resting, walking and playing, and counts steps.</p>
           </li>
           <li>
             <h3>Each dog sets its own normal</h3>
@@ -214,28 +214,28 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
       <div class="label mono"><b>Honest status</b>November 2026</div>
       <div>
         <h2>An early prototype that runs today.</h2>
-        <p>Everything below is built and working on a development board on my desk. It hasn't been on a real patient yet.</p>
+        <p>Everything below is built and working. It hasn't been on a real dog yet.</p>
         <div class="status">
-          <div><span class="chip done">Working</span><span>Activity tracking on an ESP32 board: resting, walking, playing and steps, served live over Wi-Fi.</span></div>
+          <div><span class="chip done">Working</span><span>Activity tracking on the prototype: resting, walking, playing and steps, sent live to a phone.</span></div>
           <div><span class="chip done">Working</span><span>Vet dashboard with user-defined alert rules, patient list and 30-day trend charts, shown here with sample dogs.</span></div>
           <div><span class="chip done">Working</span><span>Live link: the dashboard reads the collar directly and updates every 2 seconds.</span></div>
-          <div><span class="chip now">In progress</span><span>Wiring the real motion sensor in place of the test signal.</span></div>
-          <div><span class="chip next">Next</span><span>A wearable version with a thumbnail-size board, a small battery and a water-resistant case, tested on a family dog.</span></div>
+          <div><span class="chip done">Working</span><span>A wearable prototype with its own motion sensor and battery, sending live readings to the dashboard.</span></div>
+          <div><span class="chip now">Next</span><span>Short, supervised, filmed test sessions on a family dog.</span></div>
         </div>
 
         <div class="shots">
           <figure>
-            <img src="img/vet-dashboard.jpg" alt="Pulsepaw vet dashboard showing alert rules, a patient table with Daisy flagged in red, and her 30-day active minutes chart." width="1084" height="1263" loading="lazy">
+            <img src="img/vet-dashboard.jpg" alt="Orvio vet dashboard showing alert rules, a patient table with Daisy flagged in red, and her 30-day active minutes chart." width="1084" height="1263" loading="lazy">
             <figcaption>The vet dashboard. Alert limits at the top, flagged patients in red, each dog's trend below. Sample data.</figcaption>
           </figure>
           <div class="side">
             <figure>
               <img src="img/collar-page.jpg" alt="The collar's own phone page showing Playing, 59 steps and minutes resting, walking and playing." width="480" height="482" loading="lazy">
-              <figcaption>The collar's own phone page, running on the board.</figcaption>
+              <figcaption>The collar's own phone page, running on the prototype.</figcaption>
             </figure>
             <figure>
-              <img src="img/live-collar.jpg" alt="Live collar panel in the dashboard, connected to the board and showing Playing, 788 steps." width="1082" height="297" loading="lazy">
-              <figcaption>The dashboard connected live to the board, still on the test signal.</figcaption>
+              <img src="img/live-collar.jpg" alt="Live readings from the wearable prototype in the dashboard: Resting, real sensor, with steps and minutes walking, playing and resting." width="1066" height="75" loading="lazy">
+              <figcaption>The dashboard reading the wearable prototype live, from its real motion sensor.</figcaption>
             </figure>
           </div>
         </div>
@@ -246,7 +246,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
       <div class="label mono"><b>About</b>who's building it</div>
       <div class="stack">
         <h2>Built by one developer in Fremont.</h2>
-        <p>I'm Ravin. I started Pulsepaw with an ESP32 development board and a small motion sensor. I wrote the collar firmware, the live phone page and the vet dashboard myself.</p>
+        <p>I'm Ravin. I built the first Orvio prototype myself: the collar software, the live phone page and the vet dashboard.</p>
         <p>Before building further, I'm talking to vets, vet techs and practice managers to find out which problem is actually worth solving.</p>
       </div>
     </section>
@@ -256,7 +256,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
         <h2 id="talk-h">Could you spare 15 minutes?</h2>
         <p>I'm not selling anything. I want to hear how your clinic follows up with dogs today, by phone or in person, whenever suits you.</p>
         <p>Reply to the email I sent your clinic, or write to me directly:</p>
-        <a class="btn" href="mailto:ravin.bhakta@gmail.com?subject=Pulsepaw%20feedback">ravin.bhakta@gmail.com</a>
+        <a class="btn" href="mailto:hello@orviohealth.com?subject=Orvio%20feedback">hello@orviohealth.com</a>
       </div>
       <div>
         <ul>
@@ -269,7 +269,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 48px; color: var(--m
   </main>
 
   <footer>
-    <span>Pulsepaw · a prototype by Ravin · Fremont, CA · <a href="mailto:ravin.bhakta@gmail.com">ravin.bhakta@gmail.com</a></span>
+    <span>Orvio · a prototype by Ravin · Fremont, CA · <a href="mailto:hello@orviohealth.com">hello@orviohealth.com</a></span>
     <span class="mono">Not a medical device. Sample data is labeled.</span>
   </footer>
 </div>
